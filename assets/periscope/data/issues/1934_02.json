@@ -1,0 +1,143 @@
+{
+  "schema": "publicat.issue/v1",
+  "issue_id": "vsesvit_1934_02",
+  "journal_id": "1934_02",
+  "pages": [
+    {
+      "page": 3,
+      "printed_page": null,
+      "image_url": "/scans/vsesvit_1934_02/p0003.jpg",
+      "thumb_url": "/scans/vsesvit_1934_02/thumbs/p0003.jpg",
+      "width": 1141,
+      "height": 1600
+    },
+    {
+      "page": 4,
+      "printed_page": null,
+      "image_url": "/scans/vsesvit_1934_02/p0004.jpg",
+      "thumb_url": "/scans/vsesvit_1934_02/thumbs/p0004.jpg",
+      "width": 1142,
+      "height": 1600
+    },
+    {
+      "page": 5,
+      "printed_page": null,
+      "image_url": "/scans/vsesvit_1934_02/p0005.jpg",
+      "thumb_url": "/scans/vsesvit_1934_02/thumbs/p0005.jpg",
+      "width": 1142,
+      "height": 1600
+    }
+  ],
+  "illustrations": [
+    {
+      "illustration_id": "vsesvit_1934_02_p0003_r002",
+      "page": 3,
+      "bbox": [
+        0.38392986165924237,
+        0.03248472213745117,
+        0.5791940092397482,
+        0.1261009931564331
+      ],
+      "caption": "",
+      "credit": "",
+      "image_url": "/illustrations/vsesvit_1934_02/vsesvit_1934_02_p0003_r002.jpg",
+      "thumb_url": "/illustrations/vsesvit_1934_02/thumbs/vsesvit_1934_02_p0003_r002.jpg",
+      "width": 362,
+      "height": 243,
+      "entry_id": null,
+      "entry_title": null,
+      "url": null
+    },
+    {
+      "illustration_id": "vsesvit_1934_02_p0003_r003",
+      "page": 3,
+      "bbox": [
+        0.10471016843727877,
+        0.1338817596435547,
+        0.9115019533883664,
+        0.49596781730651857
+      ],
+      "caption": "",
+      "credit": "",
+      "image_url": "/illustrations/vsesvit_1934_02/vsesvit_1934_02_p0003_r003.jpg",
+      "thumb_url": "/illustrations/vsesvit_1934_02/thumbs/vsesvit_1934_02_p0003_r003.jpg",
+      "width": 1496,
+      "height": 941,
+      "entry_id": null,
+      "entry_title": null,
+      "url": null
+    },
+    {
+      "illustration_id": "vsesvit_1934_02_p0004_r001",
+      "page": 4,
+      "bbox": [
+        0.0833323702336643,
+        0.03264636993408203,
+        0.9852018844727879,
+        0.4978645801544189
+      ],
+      "caption": "",
+      "credit": "",
+      "image_url": "/illustrations/vsesvit_1934_02/vsesvit_1934_02_p0004_r001.jpg",
+      "thumb_url": "/illustrations/vsesvit_1934_02/thumbs/vsesvit_1934_02_p0004_r001.jpg",
+      "width": 1600,
+      "height": 1157,
+      "entry_id": "n5",
+      "entry_title": "Перемога партії Леніна",
+      "url": "/journals/1934_02/n5"
+    },
+    {
+      "illustration_id": "vsesvit_1934_02_p0005_r002",
+      "page": 5,
+      "bbox": [
+        0.3379331791818624,
+        0.07960567474365235,
+        0.6063145061708847,
+        0.4035332679748535
+      ],
+      "caption": "",
+      "credit": "",
+      "image_url": "/illustrations/vsesvit_1934_02/vsesvit_1934_02_p0005_r002.jpg",
+      "thumb_url": "/illustrations/vsesvit_1934_02/thumbs/vsesvit_1934_02_p0005_r002.jpg",
+      "width": 498,
+      "height": 842,
+      "entry_id": "n5",
+      "entry_title": "Перемога партії Леніна",
+      "url": "/journals/1934_02/n5"
+    },
+    {
+      "illustration_id": "vsesvit_1934_02_p0005_r008",
+      "page": 5,
+      "bbox": [
+        0.23716241522940665,
+        0.7555851459503173,
+        0.7292909725014411,
+        0.9274268627166748
+      ],
+      "caption": "Хата в с. Шушенському (Сибір), де жив на засланні Володимир Ільїч",
+      "credit": "",
+      "image_url": "/illustrations/vsesvit_1934_02/vsesvit_1934_02_p0005_r008.jpg",
+      "thumb_url": "/illustrations/vsesvit_1934_02/thumbs/vsesvit_1934_02_p0005_r008.jpg",
+      "width": 913,
+      "height": 447,
+      "entry_id": "n5",
+      "entry_title": "Перемога партії Леніна",
+      "url": "/journals/1934_02/n5"
+    }
+  ],
+  "entries": [
+    {
+      "entry_id": "n5",
+      "title": "Перемога партії Леніна",
+      "author": "",
+      "status": "needs_review",
+      "pdf_pages": [
+        3,
+        4,
+        5
+      ],
+      "url": "/journals/1934_02/n5"
+    }
+  ],
+  "generated": "2026-12-04T17:29:42.998Z"
+}
