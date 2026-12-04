@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1972-09_204_001.jpg",
+  "journal": "vsesvit",
+  "year": "1972",
+  "issue": "09",
+  "page": 204,
+  "crop_index": 1,
+  "confidence": 0.8004,
+  "bbox_norm": [
+    0.607827,
+    0.240139,
+    0.65612,
+    0.329957
+  ],
+  "bbox_px": [
+    336,
+    141,
+    1124,
+    760
+  ],
+  "page_w": 1201,
+  "page_h": 1876,
+  "source_pdf": "vsesvit-1972-09.pdf"
+}

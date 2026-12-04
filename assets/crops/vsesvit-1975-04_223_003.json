@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1975-04_223_003.jpg",
+  "journal": "vsesvit",
+  "year": "1975",
+  "issue": "04",
+  "page": 223,
+  "crop_index": 3,
+  "confidence": 0.7426,
+  "bbox_norm": [
+    0.500826,
+    0.138144,
+    0.869529,
+    0.141094
+  ],
+  "bbox_px": [
+    80,
+    126,
+    1133,
+    389
+  ],
+  "page_w": 1211,
+  "page_h": 1864,
+  "source_pdf": "vsesvit-1975-04.pdf"
+}

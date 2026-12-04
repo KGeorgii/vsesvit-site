@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1979-10_166_002.jpg",
+  "journal": "vsesvit",
+  "year": "1979",
+  "issue": "10",
+  "page": 166,
+  "crop_index": 2,
+  "confidence": 0.9058,
+  "bbox_norm": [
+    0.630417,
+    0.863541,
+    0.278491,
+    0.11275
+  ],
+  "bbox_px": [
+    612,
+    1532,
+    959,
+    1746
+  ],
+  "page_w": 1246,
+  "page_h": 1898,
+  "source_pdf": "vsesvit-1979-10.pdf"
+}

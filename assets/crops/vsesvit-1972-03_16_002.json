@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1972-03_16_002.jpg",
+  "journal": "vsesvit",
+  "year": "1972",
+  "issue": "03",
+  "page": 16,
+  "crop_index": 2,
+  "confidence": 0.4036,
+  "bbox_norm": [
+    0.737615,
+    0.17863,
+    0.336692,
+    0.253942
+  ],
+  "bbox_px": [
+    678,
+    95,
+    1079,
+    562
+  ],
+  "page_w": 1191,
+  "page_h": 1839,
+  "source_pdf": "vsesvit-1972-03.pdf"
+}

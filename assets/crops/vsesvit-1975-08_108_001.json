@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1975-08_108_001.jpg",
+  "journal": "vsesvit",
+  "year": "1975",
+  "issue": "08",
+  "page": 108,
+  "crop_index": 1,
+  "confidence": 0.9184,
+  "bbox_norm": [
+    0.773508,
+    0.551807,
+    0.299264,
+    0.290648
+  ],
+  "bbox_px": [
+    763,
+    765,
+    1129,
+    1312
+  ],
+  "page_w": 1223,
+  "page_h": 1882,
+  "source_pdf": "vsesvit-1975-08.pdf"
+}

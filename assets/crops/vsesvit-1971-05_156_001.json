@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1971-05_156_001.jpg",
+  "journal": "vsesvit",
+  "year": "1971",
+  "issue": "05",
+  "page": 156,
+  "crop_index": 1,
+  "confidence": 0.9019,
+  "bbox_norm": [
+    0.215159,
+    0.266912,
+    0.206601,
+    0.180396
+  ],
+  "bbox_px": [
+    183,
+    384,
+    521,
+    776
+  ],
+  "page_w": 1636,
+  "page_h": 2173,
+  "source_pdf": "vsesvit-1971-05.pdf"
+}

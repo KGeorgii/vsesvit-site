@@ -1,0 +1,3288 @@
+{
+ "source": "vsesvit_for_website.csv — Archive 1958–1991; 6 issues in 1958, 12 a year from 1959; American = country starts with «Сполучені Штати Америки»",
+ "issues": [
+  {
+   "id": "1958_01",
+   "year": 1958,
+   "issue": "1",
+   "cover": "1958_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1958_02",
+   "year": 1958,
+   "issue": "2",
+   "cover": "1958_02.webp",
+   "american_authors": [
+    "Грехем, Маргарет"
+   ]
+  },
+  {
+   "id": "1958_03",
+   "year": 1958,
+   "issue": "3",
+   "cover": "1958_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1958_04",
+   "year": 1958,
+   "issue": "4",
+   "cover": "1958_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1958_05",
+   "year": 1958,
+   "issue": "5",
+   "cover": "1958_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1958_06",
+   "year": 1958,
+   "issue": "6",
+   "cover": "1958_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1959_01",
+   "year": 1959,
+   "issue": "1",
+   "cover": "1959_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1959_02",
+   "year": 1959,
+   "issue": "2",
+   "cover": "1959_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1959_03",
+   "year": 1959,
+   "issue": "3",
+   "cover": "1959_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1959_04",
+   "year": 1959,
+   "issue": "4",
+   "cover": "1959_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1959_05",
+   "year": 1959,
+   "issue": "5",
+   "cover": "1959_05.webp",
+   "american_authors": [
+    "Клейтон, Джон Белл"
+   ]
+  },
+  {
+   "id": "1959_06",
+   "year": 1959,
+   "issue": "6",
+   "cover": "1959_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1959_07",
+   "year": 1959,
+   "issue": "7",
+   "cover": "1959_07.webp",
+   "american_authors": [
+    "Коул,Берт"
+   ]
+  },
+  {
+   "id": "1959_08",
+   "year": 1959,
+   "issue": "8",
+   "cover": "1959_08.webp",
+   "american_authors": [
+    "Коул,Берт"
+   ]
+  },
+  {
+   "id": "1959_09",
+   "year": 1959,
+   "issue": "9",
+   "cover": "1959_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1959_10",
+   "year": 1959,
+   "issue": "10",
+   "cover": "1959_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1959_11",
+   "year": 1959,
+   "issue": "11",
+   "cover": "1959_11.webp",
+   "american_authors": [
+    "Шоу, Ірвін"
+   ]
+  },
+  {
+   "id": "1959_12",
+   "year": 1959,
+   "issue": "12",
+   "cover": "1959_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1960_01",
+   "year": 1960,
+   "issue": "1",
+   "cover": "1960_01.webp",
+   "american_authors": [
+    "Шулмен, Макс"
+   ]
+  },
+  {
+   "id": "1960_02",
+   "year": 1960,
+   "issue": "2",
+   "cover": "1960_02.webp",
+   "american_authors": [
+    "Шулмен, Макс"
+   ]
+  },
+  {
+   "id": "1960_03",
+   "year": 1960,
+   "issue": "3",
+   "cover": "1960_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1960_04",
+   "year": 1960,
+   "issue": "4",
+   "cover": "1960_04.webp",
+   "american_authors": [
+    "Фолкнер, Вільям"
+   ]
+  },
+  {
+   "id": "1960_05",
+   "year": 1960,
+   "issue": "5",
+   "cover": "1960_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1960_06",
+   "year": 1960,
+   "issue": "6",
+   "cover": "1960_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1960_07",
+   "year": 1960,
+   "issue": "7",
+   "cover": "1960_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1960_08",
+   "year": 1960,
+   "issue": "8",
+   "cover": "1960_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1960_09",
+   "year": 1960,
+   "issue": "9",
+   "cover": "1960_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1960_10",
+   "year": 1960,
+   "issue": "10",
+   "cover": "1960_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1960_11",
+   "year": 1960,
+   "issue": "11",
+   "cover": "1960_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1960_12",
+   "year": 1960,
+   "issue": "12",
+   "cover": "1960_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_01",
+   "year": 1961,
+   "issue": "1",
+   "cover": "1961_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_02",
+   "year": 1961,
+   "issue": "2",
+   "cover": "1961_02.webp",
+   "american_authors": [
+    "Олгрен, Нельсон"
+   ]
+  },
+  {
+   "id": "1961_03",
+   "year": 1961,
+   "issue": "3",
+   "cover": "1961_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_04",
+   "year": 1961,
+   "issue": "4",
+   "cover": "1961_04.webp",
+   "american_authors": [
+    "Сароян, Вільям"
+   ]
+  },
+  {
+   "id": "1961_05",
+   "year": 1961,
+   "issue": "5",
+   "cover": "1961_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_06",
+   "year": 1961,
+   "issue": "6",
+   "cover": "1961_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_07",
+   "year": 1961,
+   "issue": "7",
+   "cover": "1961_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_08",
+   "year": 1961,
+   "issue": "8",
+   "cover": "1961_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_09",
+   "year": 1961,
+   "issue": "9",
+   "cover": "1961_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_10",
+   "year": 1961,
+   "issue": "10",
+   "cover": "1961_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_11",
+   "year": 1961,
+   "issue": "11",
+   "cover": "1961_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1961_12",
+   "year": 1961,
+   "issue": "12",
+   "cover": "1961_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1962_01",
+   "year": 1962,
+   "issue": "1",
+   "cover": "1962_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1962_02",
+   "year": 1962,
+   "issue": "2",
+   "cover": "1962_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1962_03",
+   "year": 1962,
+   "issue": "3",
+   "cover": "1962_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1962_04",
+   "year": 1962,
+   "issue": "4",
+   "cover": "1962_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1962_05",
+   "year": 1962,
+   "issue": "5",
+   "cover": "1962_05.webp",
+   "american_authors": [
+    "Бредбері, Рей"
+   ]
+  },
+  {
+   "id": "1962_06",
+   "year": 1962,
+   "issue": "6",
+   "cover": "1962_06.webp",
+   "american_authors": [
+    "Бредбері, Рей"
+   ]
+  },
+  {
+   "id": "1962_07",
+   "year": 1962,
+   "issue": "7",
+   "cover": "1962_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1962_08",
+   "year": 1962,
+   "issue": "8",
+   "cover": "1962_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1962_09",
+   "year": 1962,
+   "issue": "9",
+   "cover": "1962_09.webp",
+   "american_authors": [
+    "Фолкнер, Вільям"
+   ]
+  },
+  {
+   "id": "1962_10",
+   "year": 1962,
+   "issue": "10",
+   "cover": "1962_10.webp",
+   "american_authors": [
+    "Уїтмен, Уолт"
+   ]
+  },
+  {
+   "id": "1962_11",
+   "year": 1962,
+   "issue": "11",
+   "cover": "1962_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1962_12",
+   "year": 1962,
+   "issue": "12",
+   "cover": "1962_12.webp",
+   "american_authors": [
+    "Колдуелл, Ерскін"
+   ]
+  },
+  {
+   "id": "1963_01",
+   "year": 1963,
+   "issue": "1",
+   "cover": "1963_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1963_02",
+   "year": 1963,
+   "issue": "2",
+   "cover": "1963_02.webp",
+   "american_authors": [
+    "Міддоу, Дж"
+   ]
+  },
+  {
+   "id": "1963_03",
+   "year": 1963,
+   "issue": "3",
+   "cover": "1963_03.webp",
+   "american_authors": [
+    "Стевіс, Беррі"
+   ]
+  },
+  {
+   "id": "1963_04",
+   "year": 1963,
+   "issue": "4",
+   "cover": "1963_04.webp",
+   "american_authors": [
+    "Коннел, Івен"
+   ]
+  },
+  {
+   "id": "1963_05",
+   "year": 1963,
+   "issue": "5",
+   "cover": "1963_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1963_06",
+   "year": 1963,
+   "issue": "6",
+   "cover": "1963_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1963_07",
+   "year": 1963,
+   "issue": "7",
+   "cover": "1963_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1963_08",
+   "year": 1963,
+   "issue": "8",
+   "cover": "1963_08.webp",
+   "american_authors": [
+    "Олбрайт, Джон"
+   ]
+  },
+  {
+   "id": "1963_09",
+   "year": 1963,
+   "issue": "9",
+   "cover": "1963_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1963_10",
+   "year": 1963,
+   "issue": "10",
+   "cover": "1963_10.webp",
+   "american_authors": [
+    "Сароян, Вільям"
+   ]
+  },
+  {
+   "id": "1963_11",
+   "year": 1963,
+   "issue": "11",
+   "cover": "1963_11.webp",
+   "american_authors": [
+    "Стоун, Філіп Олстон"
+   ]
+  },
+  {
+   "id": "1963_12",
+   "year": 1963,
+   "issue": "12",
+   "cover": "1963_12.webp",
+   "american_authors": [
+    "Бухвальд, Apт",
+    "Стоун, Філіп Олстон"
+   ]
+  },
+  {
+   "id": "1964_01",
+   "year": 1964,
+   "issue": "1",
+   "cover": "1964_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1964_02",
+   "year": 1964,
+   "issue": "2",
+   "cover": "1964_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1964_03",
+   "year": 1964,
+   "issue": "3",
+   "cover": "1964_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1964_04",
+   "year": 1964,
+   "issue": "4",
+   "cover": "1964_04.webp",
+   "american_authors": [
+    "Саллівен, Френк"
+   ]
+  },
+  {
+   "id": "1964_05",
+   "year": 1964,
+   "issue": "5",
+   "cover": "1964_05.webp",
+   "american_authors": [
+    "Стейнбек, Джон"
+   ]
+  },
+  {
+   "id": "1964_06",
+   "year": 1964,
+   "issue": "6",
+   "cover": "1964_06.webp",
+   "american_authors": [
+    "Коттер, Джозеф Сімон (молодший)",
+    "Кюні, Уорінг",
+    "Олбі, Едвард",
+    "Уокер, Маргарет",
+    "Хейден, Роберт Е",
+    "Х’юз, Ленгстон"
+   ]
+  },
+  {
+   "id": "1964_07",
+   "year": 1964,
+   "issue": "7",
+   "cover": "1964_07.webp",
+   "american_authors": [
+    "Фрост, Роберт"
+   ]
+  },
+  {
+   "id": "1964_08",
+   "year": 1964,
+   "issue": "8",
+   "cover": "1964_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1964_09",
+   "year": 1964,
+   "issue": "9",
+   "cover": "1964_09.webp",
+   "american_authors": [
+    "Міен, Томас"
+   ]
+  },
+  {
+   "id": "1964_10",
+   "year": 1964,
+   "issue": "10",
+   "cover": "1964_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1964_11",
+   "year": 1964,
+   "issue": "11",
+   "cover": "1964_11.webp",
+   "american_authors": [
+    "Бредбері, Рей"
+   ]
+  },
+  {
+   "id": "1964_12",
+   "year": 1964,
+   "issue": "12",
+   "cover": "1964_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1965_01",
+   "year": 1965,
+   "issue": "1",
+   "cover": "1965_01.webp",
+   "american_authors": [
+    "Стейнбек, Джон"
+   ]
+  },
+  {
+   "id": "1965_02",
+   "year": 1965,
+   "issue": "2",
+   "cover": "1965_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1965_03",
+   "year": 1965,
+   "issue": "3",
+   "cover": "1965_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1965_04",
+   "year": 1965,
+   "issue": "4",
+   "cover": "1965_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1965_05",
+   "year": 1965,
+   "issue": "5",
+   "cover": "1965_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1965_06",
+   "year": 1965,
+   "issue": "6",
+   "cover": "1965_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1965_07",
+   "year": 1965,
+   "issue": "7",
+   "cover": "1965_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1965_08",
+   "year": 1965,
+   "issue": "8",
+   "cover": "1965_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1965_09",
+   "year": 1965,
+   "issue": "9",
+   "cover": "1965_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1965_10",
+   "year": 1965,
+   "issue": "10",
+   "cover": "1965_10.webp",
+   "american_authors": [
+    "Бартелм (Бартельм), Дональд",
+    "Сакстон, Александр"
+   ]
+  },
+  {
+   "id": "1965_11",
+   "year": 1965,
+   "issue": "11",
+   "cover": "1965_11.webp",
+   "american_authors": [
+    "Сакстон, Александр"
+   ]
+  },
+  {
+   "id": "1965_12",
+   "year": 1965,
+   "issue": "12",
+   "cover": "1965_12.webp",
+   "american_authors": [
+    "Хілл,Джо"
+   ]
+  },
+  {
+   "id": "1966_01",
+   "year": 1966,
+   "issue": "1",
+   "cover": "1966_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1966_02",
+   "year": 1966,
+   "issue": "2",
+   "cover": "1966_02.webp",
+   "american_authors": [
+    "Стоун, Ірвінг"
+   ]
+  },
+  {
+   "id": "1966_03",
+   "year": 1966,
+   "issue": "3",
+   "cover": "1966_03.webp",
+   "american_authors": [
+    "Стоун, Ірвінг"
+   ]
+  },
+  {
+   "id": "1966_04",
+   "year": 1966,
+   "issue": "4",
+   "cover": "1966_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1966_05",
+   "year": 1966,
+   "issue": "5",
+   "cover": "1966_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1966_06",
+   "year": 1966,
+   "issue": "6",
+   "cover": "1966_06.webp",
+   "american_authors": [
+    "Торбер (Тербер, Тарбер), Джеймс"
+   ]
+  },
+  {
+   "id": "1966_07",
+   "year": 1966,
+   "issue": "7",
+   "cover": "1966_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1966_08",
+   "year": 1966,
+   "issue": "8",
+   "cover": "1966_08.webp",
+   "american_authors": [
+    "Сендберг, Карл"
+   ]
+  },
+  {
+   "id": "1966_09",
+   "year": 1966,
+   "issue": "9",
+   "cover": "1966_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1966_10",
+   "year": 1966,
+   "issue": "10",
+   "cover": "1966_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1966_11",
+   "year": 1966,
+   "issue": "11",
+   "cover": "1966_11.webp",
+   "american_authors": [
+    "Карр Е."
+   ]
+  },
+  {
+   "id": "1966_12",
+   "year": 1966,
+   "issue": "12",
+   "cover": "1966_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_01",
+   "year": 1967,
+   "issue": "1",
+   "cover": "1967_01.webp",
+   "american_authors": [
+    "Хантер, Івен"
+   ]
+  },
+  {
+   "id": "1967_02",
+   "year": 1967,
+   "issue": "2",
+   "cover": "1967_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_03",
+   "year": 1967,
+   "issue": "3",
+   "cover": "1967_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_04",
+   "year": 1967,
+   "issue": "4",
+   "cover": "1967_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_05",
+   "year": 1967,
+   "issue": "5",
+   "cover": "1967_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_06",
+   "year": 1967,
+   "issue": "6",
+   "cover": "1967_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_07",
+   "year": 1967,
+   "issue": "7",
+   "cover": "1967_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_08",
+   "year": 1967,
+   "issue": "8",
+   "cover": "1967_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_09",
+   "year": 1967,
+   "issue": "9",
+   "cover": "1967_09.webp",
+   "american_authors": [
+    "Торбер (Тербер, Тарбер), Джеймс"
+   ]
+  },
+  {
+   "id": "1967_10",
+   "year": 1967,
+   "issue": "10",
+   "cover": "1967_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_11",
+   "year": 1967,
+   "issue": "11",
+   "cover": "1967_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1967_12",
+   "year": 1967,
+   "issue": "12",
+   "cover": "1967_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_01",
+   "year": 1968,
+   "issue": "1",
+   "cover": "1968_01.webp",
+   "american_authors": [
+    "Сароян, Вільям"
+   ]
+  },
+  {
+   "id": "1968_02",
+   "year": 1968,
+   "issue": "2",
+   "cover": "1968_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_03",
+   "year": 1968,
+   "issue": "3",
+   "cover": "1968_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_04",
+   "year": 1968,
+   "issue": "4",
+   "cover": "1968_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_05",
+   "year": 1968,
+   "issue": "5",
+   "cover": "1968_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_06",
+   "year": 1968,
+   "issue": "6",
+   "cover": "1968_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_07",
+   "year": 1968,
+   "issue": "7",
+   "cover": "1968_07.webp",
+   "american_authors": [
+    "Бейкер С. & Герні Е."
+   ]
+  },
+  {
+   "id": "1968_08",
+   "year": 1968,
+   "issue": "8",
+   "cover": "1968_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_09",
+   "year": 1968,
+   "issue": "9",
+   "cover": "1968_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_10",
+   "year": 1968,
+   "issue": "10",
+   "cover": "1968_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_11",
+   "year": 1968,
+   "issue": "11",
+   "cover": "1968_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1968_12",
+   "year": 1968,
+   "issue": "12",
+   "cover": "1968_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1969_01",
+   "year": 1969,
+   "issue": "1",
+   "cover": "1969_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1969_02",
+   "year": 1969,
+   "issue": "2",
+   "cover": "1969_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1969_03",
+   "year": 1969,
+   "issue": "3",
+   "cover": "1969_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1969_04",
+   "year": 1969,
+   "issue": "4",
+   "cover": "1969_04.webp",
+   "american_authors": [
+    "Хемінгуей, Ернест",
+    "Х’юз, Ленгстон"
+   ]
+  },
+  {
+   "id": "1969_05",
+   "year": 1969,
+   "issue": "5",
+   "cover": "1969_05.webp",
+   "american_authors": [
+    "Уїтмен, Уолт",
+    "Хемінгуей, Ернест"
+   ]
+  },
+  {
+   "id": "1969_06",
+   "year": 1969,
+   "issue": "6",
+   "cover": "1969_06.webp",
+   "american_authors": [
+    "Хемінгуей, Ернест"
+   ]
+  },
+  {
+   "id": "1969_07",
+   "year": 1969,
+   "issue": "7",
+   "cover": "1969_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1969_08",
+   "year": 1969,
+   "issue": "8",
+   "cover": "1969_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1969_09",
+   "year": 1969,
+   "issue": "9",
+   "cover": "1969_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1969_10",
+   "year": 1969,
+   "issue": "10",
+   "cover": "1969_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1969_11",
+   "year": 1969,
+   "issue": "11",
+   "cover": "1969_11.webp",
+   "american_authors": [
+    "Ліггет Б."
+   ]
+  },
+  {
+   "id": "1969_12",
+   "year": 1969,
+   "issue": "12",
+   "cover": "1969_12.webp",
+   "american_authors": [
+    "Апдайк, Джон"
+   ]
+  },
+  {
+   "id": "1970_01",
+   "year": 1970,
+   "issue": "1",
+   "cover": "1970_01.webp",
+   "american_authors": [
+    "Фолкнер, Вільям"
+   ]
+  },
+  {
+   "id": "1970_02",
+   "year": 1970,
+   "issue": "2",
+   "cover": "1970_02.webp",
+   "american_authors": [
+    "Фолкнер, Вільям"
+   ]
+  },
+  {
+   "id": "1970_03",
+   "year": 1970,
+   "issue": "3",
+   "cover": "1970_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1970_04",
+   "year": 1970,
+   "issue": "4",
+   "cover": "1970_04.webp",
+   "american_authors": [
+    "Бухвальд, Apт",
+    "Галпер, Альберт",
+    "Х’юз, Ленгстон"
+   ]
+  },
+  {
+   "id": "1970_05",
+   "year": 1970,
+   "issue": "5",
+   "cover": "1970_05.webp",
+   "american_authors": [
+    "Азімов, Айзек",
+    "Галпер, Альберт",
+    "Ларднер, Рінг",
+    "Торбер (Тербер, Тарбер), Джеймс"
+   ]
+  },
+  {
+   "id": "1970_06",
+   "year": 1970,
+   "issue": "6",
+   "cover": "1970_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1970_07",
+   "year": 1970,
+   "issue": "7",
+   "cover": "1970_07.webp",
+   "american_authors": [
+    "Х’юз, Ленгстон"
+   ]
+  },
+  {
+   "id": "1970_08",
+   "year": 1970,
+   "issue": "8",
+   "cover": "1970_08.webp",
+   "american_authors": [
+    "Мейфілд, Джуліан"
+   ]
+  },
+  {
+   "id": "1970_09",
+   "year": 1970,
+   "issue": "9",
+   "cover": "1970_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1970_10",
+   "year": 1970,
+   "issue": "10",
+   "cover": "1970_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1970_11",
+   "year": 1970,
+   "issue": "11",
+   "cover": "1970_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1970_12",
+   "year": 1970,
+   "issue": "12",
+   "cover": "1970_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1971_01",
+   "year": 1971,
+   "issue": "1",
+   "cover": "1971_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1971_02",
+   "year": 1971,
+   "issue": "2",
+   "cover": "1971_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1971_03",
+   "year": 1971,
+   "issue": "3",
+   "cover": "1971_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1971_04",
+   "year": 1971,
+   "issue": "4",
+   "cover": "1971_04.webp",
+   "american_authors": [
+    "Ларднер, Рінг"
+   ]
+  },
+  {
+   "id": "1971_05",
+   "year": 1971,
+   "issue": "5",
+   "cover": "1971_05.webp",
+   "american_authors": [
+    "Бестер, Альфред"
+   ]
+  },
+  {
+   "id": "1971_06",
+   "year": 1971,
+   "issue": "6",
+   "cover": "1971_06.webp",
+   "american_authors": [
+    "Бессі, Альва"
+   ]
+  },
+  {
+   "id": "1971_07",
+   "year": 1971,
+   "issue": "7",
+   "cover": "1971_07.webp",
+   "american_authors": [
+    "Бессі, Альва"
+   ]
+  },
+  {
+   "id": "1971_08",
+   "year": 1971,
+   "issue": "8",
+   "cover": "1971_08.webp",
+   "american_authors": [
+    "Браун, Стерлінг А",
+    "Девіс, Френк Маршал",
+    "Джонсон, Фентон"
+   ]
+  },
+  {
+   "id": "1971_09",
+   "year": 1971,
+   "issue": "9",
+   "cover": "1971_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1971_10",
+   "year": 1971,
+   "issue": "10",
+   "cover": "1971_10.webp",
+   "american_authors": [
+    "Фолкнер, Вільям"
+   ]
+  },
+  {
+   "id": "1971_11",
+   "year": 1971,
+   "issue": "11",
+   "cover": "1971_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1971_12",
+   "year": 1971,
+   "issue": "12",
+   "cover": "1971_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1972_01",
+   "year": 1972,
+   "issue": "1",
+   "cover": "1972_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1972_02",
+   "year": 1972,
+   "issue": "2",
+   "cover": "1972_02.webp",
+   "american_authors": [
+    "Бічер, Джон",
+    "Блай, Роберт",
+    "Вайлі, Елінор",
+    "Весей, Пол",
+    "Віллард, Пенсі",
+    "Джінсберг, Аллен",
+    "Кендл, Ленор",
+    "Купферберг, Тюлі",
+    "Лафарж, Пітер",
+    "Левертов, Деніз (Деніс)",
+    "Леві Д. А.",
+    "Лонг, Борт",
+    "Лоуелл, Роберт",
+    "Мак-Кей (Маккей), Клод",
+    "Остін, Мері",
+    "Петчен, Кеннет",
+    "Поллак, Фелікс",
+    "Ретке, Теодор",
+    "Ріпланскі, Наомі",
+    "Ріс, Сем",
+    "Санчес, Соня",
+    "Х’юз, Ленгстон"
+   ]
+  },
+  {
+   "id": "1972_03",
+   "year": 1972,
+   "issue": "3",
+   "cover": "1972_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1972_04",
+   "year": 1972,
+   "issue": "4",
+   "cover": "1972_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1972_05",
+   "year": 1972,
+   "issue": "5",
+   "cover": "1972_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1972_06",
+   "year": 1972,
+   "issue": "6",
+   "cover": "1972_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1972_07",
+   "year": 1972,
+   "issue": "7",
+   "cover": "1972_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1972_08",
+   "year": 1972,
+   "issue": "8",
+   "cover": "1972_08.webp",
+   "american_authors": [
+    "Хейлі, Артур"
+   ]
+  },
+  {
+   "id": "1972_09",
+   "year": 1972,
+   "issue": "9",
+   "cover": "1972_09.webp",
+   "american_authors": [
+    "Хейлі, Артур"
+   ]
+  },
+  {
+   "id": "1972_10",
+   "year": 1972,
+   "issue": "10",
+   "cover": "1972_10.webp",
+   "american_authors": [
+    "Трейсі, Вірджінія"
+   ]
+  },
+  {
+   "id": "1972_11",
+   "year": 1972,
+   "issue": "11",
+   "cover": "1972_11.webp",
+   "american_authors": [
+    "Гоч, Едвард (Едвард Д.)"
+   ]
+  },
+  {
+   "id": "1972_12",
+   "year": 1972,
+   "issue": "12",
+   "cover": "1972_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1973_01",
+   "year": 1973,
+   "issue": "1",
+   "cover": "1973_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1973_02",
+   "year": 1973,
+   "issue": "2",
+   "cover": "1973_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1973_03",
+   "year": 1973,
+   "issue": "3",
+   "cover": "1973_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1973_04",
+   "year": 1973,
+   "issue": "4",
+   "cover": "1973_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1973_05",
+   "year": 1973,
+   "issue": "5",
+   "cover": "1973_05.webp",
+   "american_authors": [
+    "Вулф, Томас"
+   ]
+  },
+  {
+   "id": "1973_06",
+   "year": 1973,
+   "issue": "6",
+   "cover": "1973_06.webp",
+   "american_authors": [
+    "Вулф, Томас"
+   ]
+  },
+  {
+   "id": "1973_07",
+   "year": 1973,
+   "issue": "7",
+   "cover": "1973_07.webp",
+   "american_authors": [
+    "Вулф, Томас"
+   ]
+  },
+  {
+   "id": "1973_08",
+   "year": 1973,
+   "issue": "8",
+   "cover": "1973_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1973_09",
+   "year": 1973,
+   "issue": "9",
+   "cover": "1973_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1973_10",
+   "year": 1973,
+   "issue": "10",
+   "cover": "1973_10.webp",
+   "american_authors": [
+    "П’юзо, Маріо"
+   ]
+  },
+  {
+   "id": "1973_11",
+   "year": 1973,
+   "issue": "11",
+   "cover": "1973_11.webp",
+   "american_authors": [
+    "П’юзо, Маріо"
+   ]
+  },
+  {
+   "id": "1973_12",
+   "year": 1973,
+   "issue": "12",
+   "cover": "1973_12.webp",
+   "american_authors": [
+    "П’юзо, Маріо"
+   ]
+  },
+  {
+   "id": "1974_01",
+   "year": 1974,
+   "issue": "1",
+   "cover": "1974_01.webp",
+   "american_authors": [
+    "П’юзо, Маріо"
+   ]
+  },
+  {
+   "id": "1974_02",
+   "year": 1974,
+   "issue": "2",
+   "cover": "1974_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1974_03",
+   "year": 1974,
+   "issue": "3",
+   "cover": "1974_03.webp",
+   "american_authors": [
+    "Фрост, Роберт"
+   ]
+  },
+  {
+   "id": "1974_04",
+   "year": 1974,
+   "issue": "4",
+   "cover": "1974_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1974_05",
+   "year": 1974,
+   "issue": "5",
+   "cover": "1974_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1974_06",
+   "year": 1974,
+   "issue": "6",
+   "cover": "1974_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1974_07",
+   "year": 1974,
+   "issue": "7",
+   "cover": "1974_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1974_08",
+   "year": 1974,
+   "issue": "8",
+   "cover": "1974_08.webp",
+   "american_authors": [
+    "Уелті, Юдора"
+   ]
+  },
+  {
+   "id": "1974_09",
+   "year": 1974,
+   "issue": "9",
+   "cover": "1974_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1974_10",
+   "year": 1974,
+   "issue": "10",
+   "cover": "1974_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1974_11",
+   "year": 1974,
+   "issue": "11",
+   "cover": "1974_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1974_12",
+   "year": 1974,
+   "issue": "12",
+   "cover": "1974_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1975_01",
+   "year": 1975,
+   "issue": "1",
+   "cover": "1975_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1975_02",
+   "year": 1975,
+   "issue": "2",
+   "cover": "1975_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1975_03",
+   "year": 1975,
+   "issue": "3",
+   "cover": "1975_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1975_04",
+   "year": 1975,
+   "issue": "4",
+   "cover": "1975_04.webp",
+   "american_authors": [
+    "Хемінгуей, Ернест"
+   ]
+  },
+  {
+   "id": "1975_05",
+   "year": 1975,
+   "issue": "5",
+   "cover": "1975_05.webp",
+   "american_authors": [
+    "Колдуелл, Ерскін"
+   ]
+  },
+  {
+   "id": "1975_06",
+   "year": 1975,
+   "issue": "6",
+   "cover": "1975_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1975_07",
+   "year": 1975,
+   "issue": "7",
+   "cover": "1975_07.webp",
+   "american_authors": [
+    "Фолкнер, Вільям"
+   ]
+  },
+  {
+   "id": "1975_08",
+   "year": 1975,
+   "issue": "8",
+   "cover": "1975_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1975_09",
+   "year": 1975,
+   "issue": "9",
+   "cover": "1975_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1975_10",
+   "year": 1975,
+   "issue": "10",
+   "cover": "1975_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1975_11",
+   "year": 1975,
+   "issue": "11",
+   "cover": "1975_11.webp",
+   "american_authors": [
+    "Лі Мастерс, Едгар"
+   ]
+  },
+  {
+   "id": "1975_12",
+   "year": 1975,
+   "issue": "12",
+   "cover": "1975_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1976_01",
+   "year": 1976,
+   "issue": "1",
+   "cover": "1976_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1976_02",
+   "year": 1976,
+   "issue": "2",
+   "cover": "1976_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1976_03",
+   "year": 1976,
+   "issue": "3",
+   "cover": "1976_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1976_04",
+   "year": 1976,
+   "issue": "4",
+   "cover": "1976_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1976_05",
+   "year": 1976,
+   "issue": "5",
+   "cover": "1976_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1976_06",
+   "year": 1976,
+   "issue": "6",
+   "cover": "1976_06.webp",
+   "american_authors": [
+    "Блай, Роберт",
+    "Крілі, Роберт",
+    "Левертов, Деніз (Деніс)",
+    "Фіцджеральд, Френсіс Скотт"
+   ]
+  },
+  {
+   "id": "1976_07",
+   "year": 1976,
+   "issue": "7",
+   "cover": "1976_07.webp",
+   "american_authors": [
+    "Велч, Джеймс",
+    "Момадей, Наварра Скотт",
+    "Ніатум, Дуейн",
+    "Редберд, Дюк"
+   ]
+  },
+  {
+   "id": "1976_08",
+   "year": 1976,
+   "issue": "8",
+   "cover": "1976_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1976_09",
+   "year": 1976,
+   "issue": "9",
+   "cover": "1976_09.webp",
+   "american_authors": [
+    "Твен, Марк"
+   ]
+  },
+  {
+   "id": "1976_10",
+   "year": 1976,
+   "issue": "10",
+   "cover": "1976_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1976_11",
+   "year": 1976,
+   "issue": "11",
+   "cover": "1976_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1976_12",
+   "year": 1976,
+   "issue": "12",
+   "cover": "1976_12.webp",
+   "american_authors": [
+    "Сігел, Ерік"
+   ]
+  },
+  {
+   "id": "1977_01",
+   "year": 1977,
+   "issue": "1",
+   "cover": "1977_01.webp",
+   "american_authors": [
+    "Оутс, Джойс Керол"
+   ]
+  },
+  {
+   "id": "1977_02",
+   "year": 1977,
+   "issue": "2",
+   "cover": "1977_02.webp",
+   "american_authors": [
+    "Уїтмен, Уолт"
+   ]
+  },
+  {
+   "id": "1977_03",
+   "year": 1977,
+   "issue": "3",
+   "cover": "1977_03.webp",
+   "american_authors": [
+    "Марч, Вільям",
+    "Мелвілл, Герман",
+    "О’Коннор, Фланнері",
+    "О’Хара, Джон",
+    "Сароян, Вільям",
+    "Уїльямс, Теннесі",
+    "Фолкнер, Вільям"
+   ]
+  },
+  {
+   "id": "1977_04",
+   "year": 1977,
+   "issue": "4",
+   "cover": "1977_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1977_05",
+   "year": 1977,
+   "issue": "5",
+   "cover": "1977_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1977_06",
+   "year": 1977,
+   "issue": "6",
+   "cover": "1977_06.webp",
+   "american_authors": [
+    "Емерсон, Ральф Уоддо"
+   ]
+  },
+  {
+   "id": "1977_07",
+   "year": 1977,
+   "issue": "7",
+   "cover": "1977_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1977_08",
+   "year": 1977,
+   "issue": "8",
+   "cover": "1977_08.webp",
+   "american_authors": [
+    "Лонгфелло, Генрі"
+   ]
+  },
+  {
+   "id": "1977_09",
+   "year": 1977,
+   "issue": "9",
+   "cover": "1977_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1977_10",
+   "year": 1977,
+   "issue": "10",
+   "cover": "1977_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1977_11",
+   "year": 1977,
+   "issue": "11",
+   "cover": "1977_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1977_12",
+   "year": 1977,
+   "issue": "12",
+   "cover": "1977_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1978_01",
+   "year": 1978,
+   "issue": "1",
+   "cover": "1978_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1978_02",
+   "year": 1978,
+   "issue": "2",
+   "cover": "1978_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1978_03",
+   "year": 1978,
+   "issue": "3",
+   "cover": "1978_03.webp",
+   "american_authors": [
+    "Пікерналл, Кларенс",
+    "Самік",
+    "Тукту"
+   ]
+  },
+  {
+   "id": "1978_04",
+   "year": 1978,
+   "issue": "4",
+   "cover": "1978_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1978_05",
+   "year": 1978,
+   "issue": "5",
+   "cover": "1978_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1978_06",
+   "year": 1978,
+   "issue": "6",
+   "cover": "1978_06.webp",
+   "american_authors": [
+    "Портер, Кетрін Енн"
+   ]
+  },
+  {
+   "id": "1978_07",
+   "year": 1978,
+   "issue": "7",
+   "cover": "1978_07.webp",
+   "american_authors": [
+    "Портер, Кетрін Енн"
+   ]
+  },
+  {
+   "id": "1978_08",
+   "year": 1978,
+   "issue": "8",
+   "cover": "1978_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1978_09",
+   "year": 1978,
+   "issue": "9",
+   "cover": "1978_09.webp",
+   "american_authors": [
+    "Доктороу, Едгар Лоренс"
+   ]
+  },
+  {
+   "id": "1978_10",
+   "year": 1978,
+   "issue": "10",
+   "cover": "1978_10.webp",
+   "american_authors": [
+    "Доктороу, Едгар Лоренс"
+   ]
+  },
+  {
+   "id": "1978_11",
+   "year": 1978,
+   "issue": "11",
+   "cover": "1978_11.webp",
+   "american_authors": [
+    "Вайт-Клауд, Том",
+    "Віджіл, Вікі",
+    "Доктороу, Едгар Лоренс",
+    "Кенні, Моріс",
+    "Колфакс, Грег",
+    "Лопес, Алонсо",
+    "Олівер, Бетті",
+    "Ортіс, Саймон",
+    "Паулзіне, Нікі",
+    "Ред-Клауд, Фред",
+    "Сент-Клер, Даррел Деніел",
+    "Сміт, Річард",
+    "Тсо, Юджін"
+   ]
+  },
+  {
+   "id": "1978_12",
+   "year": 1978,
+   "issue": "12",
+   "cover": "1978_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1979_01",
+   "year": 1979,
+   "issue": "1",
+   "cover": "1979_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1979_02",
+   "year": 1979,
+   "issue": "2",
+   "cover": "1979_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1979_03",
+   "year": 1979,
+   "issue": "3",
+   "cover": "1979_03.webp",
+   "american_authors": [
+    "Шоу, Ірвін"
+   ]
+  },
+  {
+   "id": "1979_04",
+   "year": 1979,
+   "issue": "4",
+   "cover": "1979_04.webp",
+   "american_authors": [
+    "Шоу, Ірвін"
+   ]
+  },
+  {
+   "id": "1979_05",
+   "year": 1979,
+   "issue": "5",
+   "cover": "1979_05.webp",
+   "american_authors": [
+    "Шоу, Ірвін"
+   ]
+  },
+  {
+   "id": "1979_06",
+   "year": 1979,
+   "issue": "6",
+   "cover": "1979_06.webp",
+   "american_authors": [
+    "Лонгфелло, Генрі"
+   ]
+  },
+  {
+   "id": "1979_07",
+   "year": 1979,
+   "issue": "7",
+   "cover": "1979_07.webp",
+   "american_authors": [
+    "Хемінгуей, Ернест"
+   ]
+  },
+  {
+   "id": "1979_08",
+   "year": 1979,
+   "issue": "8",
+   "cover": "1979_08.webp",
+   "american_authors": [
+    "Керуак, Джек"
+   ]
+  },
+  {
+   "id": "1979_09",
+   "year": 1979,
+   "issue": "9",
+   "cover": "1979_09.webp",
+   "american_authors": [
+    "Бредбері, Рей",
+    "Воннегут, Курт"
+   ]
+  },
+  {
+   "id": "1979_10",
+   "year": 1979,
+   "issue": "10",
+   "cover": "1979_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1979_11",
+   "year": 1979,
+   "issue": "11",
+   "cover": "1979_11.webp",
+   "american_authors": [
+    "Хілл,Джо"
+   ]
+  },
+  {
+   "id": "1979_12",
+   "year": 1979,
+   "issue": "12",
+   "cover": "1979_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1980_01",
+   "year": 1980,
+   "issue": "1",
+   "cover": "1980_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1980_02",
+   "year": 1980,
+   "issue": "2",
+   "cover": "1980_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1980_03",
+   "year": 1980,
+   "issue": "3",
+   "cover": "1980_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1980_04",
+   "year": 1980,
+   "issue": "4",
+   "cover": "1980_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1980_05",
+   "year": 1980,
+   "issue": "5",
+   "cover": "1980_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1980_06",
+   "year": 1980,
+   "issue": "6",
+   "cover": "1980_06.webp",
+   "american_authors": [
+    "Гаррісон, Вільям",
+    "Чандлер (Чендлер), Реймонд"
+   ]
+  },
+  {
+   "id": "1980_07",
+   "year": 1980,
+   "issue": "7",
+   "cover": "1980_07.webp",
+   "american_authors": [
+    "Маккол, Ден"
+   ]
+  },
+  {
+   "id": "1980_08",
+   "year": 1980,
+   "issue": "8",
+   "cover": "1980_08.webp",
+   "american_authors": [
+    "Маккол, Ден"
+   ]
+  },
+  {
+   "id": "1980_09",
+   "year": 1980,
+   "issue": "9",
+   "cover": "1980_09.webp",
+   "american_authors": [
+    "Плат, Сільвія"
+   ]
+  },
+  {
+   "id": "1980_10",
+   "year": 1980,
+   "issue": "10",
+   "cover": "1980_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1980_11",
+   "year": 1980,
+   "issue": "11",
+   "cover": "1980_11.webp",
+   "american_authors": [
+    "Дюрем, Рей",
+    "Мак-Кей (Маккей), Клод",
+    "Сміт, Люсі",
+    "Х’юз, Ленгстон",
+    "Шакур, Ассата"
+   ]
+  },
+  {
+   "id": "1980_12",
+   "year": 1980,
+   "issue": "12",
+   "cover": "1980_12.webp",
+   "american_authors": [
+    "Дікінсон, Емілі (Емілі Елізабет)"
+   ]
+  },
+  {
+   "id": "1981_01",
+   "year": 1981,
+   "issue": "1",
+   "cover": "1981_01.webp",
+   "american_authors": [
+    "Ташнет, Леонард"
+   ]
+  },
+  {
+   "id": "1981_02",
+   "year": 1981,
+   "issue": "2",
+   "cover": "1981_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1981_03",
+   "year": 1981,
+   "issue": "3",
+   "cover": "1981_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1981_04",
+   "year": 1981,
+   "issue": "4",
+   "cover": "1981_04.webp",
+   "american_authors": [
+    "Аллен, Вуді"
+   ]
+  },
+  {
+   "id": "1981_05",
+   "year": 1981,
+   "issue": "5",
+   "cover": "1981_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1981_06",
+   "year": 1981,
+   "issue": "6",
+   "cover": "1981_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1981_07",
+   "year": 1981,
+   "issue": "7",
+   "cover": "1981_07.webp",
+   "american_authors": [
+    "Уест, Морріс",
+    "Хорген, Пол"
+   ]
+  },
+  {
+   "id": "1981_08",
+   "year": 1981,
+   "issue": "8",
+   "cover": "1981_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1981_09",
+   "year": 1981,
+   "issue": "9",
+   "cover": "1981_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1981_10",
+   "year": 1981,
+   "issue": "10",
+   "cover": "1981_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1981_11",
+   "year": 1981,
+   "issue": "11",
+   "cover": "1981_11.webp",
+   "american_authors": [
+    "Макграт, Томас"
+   ]
+  },
+  {
+   "id": "1981_12",
+   "year": 1981,
+   "issue": "12",
+   "cover": "1981_12.webp",
+   "american_authors": [
+    "Келлер, Девід"
+   ]
+  },
+  {
+   "id": "1982_01",
+   "year": 1982,
+   "issue": "1",
+   "cover": "1982_01.webp",
+   "american_authors": [
+    "Доктороу, Едгар Лоренс"
+   ]
+  },
+  {
+   "id": "1982_02",
+   "year": 1982,
+   "issue": "2",
+   "cover": "1982_02.webp",
+   "american_authors": [
+    "По, Едгар"
+   ]
+  },
+  {
+   "id": "1982_03",
+   "year": 1982,
+   "issue": "3",
+   "cover": "1982_03.webp",
+   "american_authors": [
+    "Лонгфелло, Генрі"
+   ]
+  },
+  {
+   "id": "1982_04",
+   "year": 1982,
+   "issue": "4",
+   "cover": "1982_04.webp",
+   "american_authors": [
+    "Торбер (Тербер, Тарбер), Джеймс"
+   ]
+  },
+  {
+   "id": "1982_05",
+   "year": 1982,
+   "issue": "5",
+   "cover": "1982_05.webp",
+   "american_authors": [
+    "Мбері, Антар (Антар Судан Катара)",
+    "Шоу, Ірвін"
+   ]
+  },
+  {
+   "id": "1982_06",
+   "year": 1982,
+   "issue": "6",
+   "cover": "1982_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1982_07",
+   "year": 1982,
+   "issue": "7",
+   "cover": "1982_07.webp",
+   "american_authors": [
+    "Суонн, Томас Бернетт"
+   ]
+  },
+  {
+   "id": "1982_08",
+   "year": 1982,
+   "issue": "8",
+   "cover": "1982_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1982_09",
+   "year": 1982,
+   "issue": "9",
+   "cover": "1982_09.webp",
+   "american_authors": [
+    "Метесон, Річард",
+    "Руні, Френк",
+    "Семсон, Джоан",
+    "Уокер, Івен",
+    "Фіш, Роберт"
+   ]
+  },
+  {
+   "id": "1982_10",
+   "year": 1982,
+   "issue": "10",
+   "cover": "1982_10.webp",
+   "american_authors": [
+    "Семсон, Джоан"
+   ]
+  },
+  {
+   "id": "1982_11",
+   "year": 1982,
+   "issue": "11",
+   "cover": "1982_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1982_12",
+   "year": 1982,
+   "issue": "12",
+   "cover": "1982_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1983_01",
+   "year": 1983,
+   "issue": "1",
+   "cover": "1983_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1983_02",
+   "year": 1983,
+   "issue": "2",
+   "cover": "1983_02.webp",
+   "american_authors": [
+    "Лонгфелло, Генрі",
+    "Маккаллерс, Карсон",
+    "Фрост, Роберт"
+   ]
+  },
+  {
+   "id": "1983_03",
+   "year": 1983,
+   "issue": "3",
+   "cover": "1983_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1983_04",
+   "year": 1983,
+   "issue": "4",
+   "cover": "1983_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1983_05",
+   "year": 1983,
+   "issue": "5",
+   "cover": "1983_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1983_06",
+   "year": 1983,
+   "issue": "6",
+   "cover": "1983_06.webp",
+   "american_authors": [
+    "Бредбері, Рей",
+    "Воннегут, Курт",
+    "Фармер, Філіп Хосе",
+    "Шеклі, Роберт"
+   ]
+  },
+  {
+   "id": "1983_07",
+   "year": 1983,
+   "issue": "7",
+   "cover": "1983_07.webp",
+   "american_authors": [
+    "Браун, Фредерік (Фредрік)"
+   ]
+  },
+  {
+   "id": "1983_08",
+   "year": 1983,
+   "issue": "8",
+   "cover": "1983_08.webp",
+   "american_authors": [
+    "Боганон, Марго",
+    "Колмен, Горас",
+    "Мабуза, Ліндіве",
+    "Мбері, Антар (Антар Судан Катара)",
+    "Садовські, Енні",
+    "Стіл, Джеймс",
+    "Троуп, Квінсі",
+    "Чівер, Джон",
+    "Шульте, Райнер"
+   ]
+  },
+  {
+   "id": "1983_09",
+   "year": 1983,
+   "issue": "9",
+   "cover": "1983_09.webp",
+   "american_authors": [
+    "Болл, Джон"
+   ]
+  },
+  {
+   "id": "1983_10",
+   "year": 1983,
+   "issue": "10",
+   "cover": "1983_10.webp",
+   "american_authors": [
+    "Болл, Джон"
+   ]
+  },
+  {
+   "id": "1983_11",
+   "year": 1983,
+   "issue": "11",
+   "cover": "1983_11.webp",
+   "american_authors": [
+    "Болл, Джон"
+   ]
+  },
+  {
+   "id": "1983_12",
+   "year": 1983,
+   "issue": "12",
+   "cover": "1983_12.webp",
+   "american_authors": [
+    "Болл, Джон"
+   ]
+  },
+  {
+   "id": "1984_01",
+   "year": 1984,
+   "issue": "1",
+   "cover": "1984_01.webp",
+   "american_authors": [
+    "Бредбері, Рей"
+   ]
+  },
+  {
+   "id": "1984_02",
+   "year": 1984,
+   "issue": "2",
+   "cover": "1984_02.webp",
+   "american_authors": [
+    "По, Едгар"
+   ]
+  },
+  {
+   "id": "1984_03",
+   "year": 1984,
+   "issue": "3",
+   "cover": "1984_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1984_04",
+   "year": 1984,
+   "issue": "4",
+   "cover": "1984_04.webp",
+   "american_authors": [
+    "Кейдін, Мартін"
+   ]
+  },
+  {
+   "id": "1984_05",
+   "year": 1984,
+   "issue": "5",
+   "cover": "1984_05.webp",
+   "american_authors": [
+    "Торбер (Тербер, Тарбер), Джеймс"
+   ]
+  },
+  {
+   "id": "1984_06",
+   "year": 1984,
+   "issue": "6",
+   "cover": "1984_06.webp",
+   "american_authors": [
+    "Макграт, Томас"
+   ]
+  },
+  {
+   "id": "1984_07",
+   "year": 1984,
+   "issue": "7",
+   "cover": "1984_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1984_08",
+   "year": 1984,
+   "issue": "8",
+   "cover": "1984_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1984_09",
+   "year": 1984,
+   "issue": "9",
+   "cover": "1984_09.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1984_10",
+   "year": 1984,
+   "issue": "10",
+   "cover": "1984_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1984_11",
+   "year": 1984,
+   "issue": "11",
+   "cover": "1984_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1984_12",
+   "year": 1984,
+   "issue": "12",
+   "cover": "1984_12.webp",
+   "american_authors": [
+    "Вест, Дон",
+    "Воннегут, Курт",
+    "Марч, Вільям"
+   ]
+  },
+  {
+   "id": "1985_01",
+   "year": 1985,
+   "issue": "1",
+   "cover": "1985_01.webp",
+   "american_authors": [
+    "Бредбері, Рей"
+   ]
+  },
+  {
+   "id": "1985_02",
+   "year": 1985,
+   "issue": "2",
+   "cover": "1985_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1985_03",
+   "year": 1985,
+   "issue": "3",
+   "cover": "1985_03.webp",
+   "american_authors": [
+    "Шоу, Ірвін"
+   ]
+  },
+  {
+   "id": "1985_04",
+   "year": 1985,
+   "issue": "4",
+   "cover": "1985_04.webp",
+   "american_authors": [
+    "Шоу, Ірвін"
+   ]
+  },
+  {
+   "id": "1985_05",
+   "year": 1985,
+   "issue": "5",
+   "cover": "1985_05.webp",
+   "american_authors": [
+    "Хелман, Ліліан",
+    "Шоу, Ірвін"
+   ]
+  },
+  {
+   "id": "1985_06",
+   "year": 1985,
+   "issue": "6",
+   "cover": "1985_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1985_07",
+   "year": 1985,
+   "issue": "7",
+   "cover": "1985_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1985_08",
+   "year": 1985,
+   "issue": "8",
+   "cover": "1985_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1985_09",
+   "year": 1985,
+   "issue": "9",
+   "cover": "1985_09.webp",
+   "american_authors": [
+    "Момадей, Наварра Скотт"
+   ]
+  },
+  {
+   "id": "1985_10",
+   "year": 1985,
+   "issue": "10",
+   "cover": "1985_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1985_11",
+   "year": 1985,
+   "issue": "11",
+   "cover": "1985_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1985_12",
+   "year": 1985,
+   "issue": "12",
+   "cover": "1985_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1986_01",
+   "year": 1986,
+   "issue": "1",
+   "cover": "1986_01.webp",
+   "american_authors": [
+    "Лу Тейн, Емма"
+   ]
+  },
+  {
+   "id": "1986_02",
+   "year": 1986,
+   "issue": "2",
+   "cover": "1986_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1986_03",
+   "year": 1986,
+   "issue": "3",
+   "cover": "1986_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1986_04",
+   "year": 1986,
+   "issue": "4",
+   "cover": "1986_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1986_05",
+   "year": 1986,
+   "issue": "5",
+   "cover": "1986_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1986_06",
+   "year": 1986,
+   "issue": "6",
+   "cover": "1986_06.webp",
+   "american_authors": [
+    "Фолкнер, Вільям"
+   ]
+  },
+  {
+   "id": "1986_07",
+   "year": 1986,
+   "issue": "7",
+   "cover": "1986_07.webp",
+   "american_authors": [
+    "Вільям, Карлос Вільямс"
+   ]
+  },
+  {
+   "id": "1986_08",
+   "year": 1986,
+   "issue": "8",
+   "cover": "1986_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1986_09",
+   "year": 1986,
+   "issue": "9",
+   "cover": "1986_09.webp",
+   "american_authors": [
+    "Артур, Роберт"
+   ]
+  },
+  {
+   "id": "1986_10",
+   "year": 1986,
+   "issue": "10",
+   "cover": "1986_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1986_11",
+   "year": 1986,
+   "issue": "11",
+   "cover": "1986_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1986_12",
+   "year": 1986,
+   "issue": "12",
+   "cover": "1986_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1987_01",
+   "year": 1987,
+   "issue": "1",
+   "cover": "1987_01.webp",
+   "american_authors": [
+    "Капоте, Трумен"
+   ]
+  },
+  {
+   "id": "1987_02",
+   "year": 1987,
+   "issue": "2",
+   "cover": "1987_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1987_03",
+   "year": 1987,
+   "issue": "3",
+   "cover": "1987_03.webp",
+   "american_authors": [
+    "Вассермен, Дейл"
+   ]
+  },
+  {
+   "id": "1987_04",
+   "year": 1987,
+   "issue": "4",
+   "cover": "1987_04.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1987_05",
+   "year": 1987,
+   "issue": "5",
+   "cover": "1987_05.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1987_06",
+   "year": 1987,
+   "issue": "6",
+   "cover": "1987_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1987_07",
+   "year": 1987,
+   "issue": "7",
+   "cover": "1987_07.webp",
+   "american_authors": [
+    "Азімов, Айзек",
+    "Лонгфелло, Генрі",
+    "Х’юз, Ленгстон"
+   ]
+  },
+  {
+   "id": "1987_08",
+   "year": 1987,
+   "issue": "8",
+   "cover": "1987_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1987_09",
+   "year": 1987,
+   "issue": "9",
+   "cover": "1987_09.webp",
+   "american_authors": [
+    "Блетті, Вільям Пітер"
+   ]
+  },
+  {
+   "id": "1987_10",
+   "year": 1987,
+   "issue": "10",
+   "cover": "1987_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1987_11",
+   "year": 1987,
+   "issue": "11",
+   "cover": "1987_11.webp",
+   "american_authors": [
+    "Рейнолдс, Мак",
+    "Х’юз, Ленгстон"
+   ]
+  },
+  {
+   "id": "1987_12",
+   "year": 1987,
+   "issue": "12",
+   "cover": "1987_12.webp",
+   "american_authors": [
+    "Капоте, Трумен"
+   ]
+  },
+  {
+   "id": "1988_01",
+   "year": 1988,
+   "issue": "1",
+   "cover": "1988_01.webp",
+   "american_authors": [
+    "Дідіон, Джоан",
+    "Чандлер (Чендлер), Реймонд"
+   ]
+  },
+  {
+   "id": "1988_02",
+   "year": 1988,
+   "issue": "2",
+   "cover": "1988_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1988_03",
+   "year": 1988,
+   "issue": "3",
+   "cover": "1988_03.webp",
+   "american_authors": [
+    "Вудгаус, Пелем Гренвілл"
+   ]
+  },
+  {
+   "id": "1988_04",
+   "year": 1988,
+   "issue": "4",
+   "cover": "1988_04.webp",
+   "american_authors": [
+    "Вілсон, Колін",
+    "Каттнер, Генрі"
+   ]
+  },
+  {
+   "id": "1988_05",
+   "year": 1988,
+   "issue": "5",
+   "cover": "1988_05.webp",
+   "american_authors": [
+    "Вілсон, Колін"
+   ]
+  },
+  {
+   "id": "1988_06",
+   "year": 1988,
+   "issue": "6",
+   "cover": "1988_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1988_07",
+   "year": 1988,
+   "issue": "7",
+   "cover": "1988_07.webp",
+   "american_authors": [
+    "Ліві, Ньюмен"
+   ]
+  },
+  {
+   "id": "1988_08",
+   "year": 1988,
+   "issue": "8",
+   "cover": "1988_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1988_09",
+   "year": 1988,
+   "issue": "9",
+   "cover": "1988_09.webp",
+   "american_authors": [
+    "Бредбері, Рей",
+    "Еліот, Томас Стернз"
+   ]
+  },
+  {
+   "id": "1988_10",
+   "year": 1988,
+   "issue": "10",
+   "cover": "1988_10.webp",
+   "american_authors": [
+    "Бредбері, Рей"
+   ]
+  },
+  {
+   "id": "1988_11",
+   "year": 1988,
+   "issue": "11",
+   "cover": "1988_11.webp",
+   "american_authors": [
+    "Бредбері, Рей"
+   ]
+  },
+  {
+   "id": "1988_12",
+   "year": 1988,
+   "issue": "12",
+   "cover": "1988_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1989_01",
+   "year": 1989,
+   "issue": "1",
+   "cover": "1989_01.webp",
+   "american_authors": [
+    "Відал, Гор",
+    "Донліві, Дж. П"
+   ]
+  },
+  {
+   "id": "1989_02",
+   "year": 1989,
+   "issue": "2",
+   "cover": "1989_02.webp",
+   "american_authors": [
+    "Відал, Гор"
+   ]
+  },
+  {
+   "id": "1989_03",
+   "year": 1989,
+   "issue": "3",
+   "cover": "1989_03.webp",
+   "american_authors": [
+    "Відал, Гор"
+   ]
+  },
+  {
+   "id": "1989_04",
+   "year": 1989,
+   "issue": "4",
+   "cover": "1989_04.webp",
+   "american_authors": [
+    "Відал, Гор"
+   ]
+  },
+  {
+   "id": "1989_05",
+   "year": 1989,
+   "issue": "5",
+   "cover": "1989_05.webp",
+   "american_authors": [
+    "Бах, Річард",
+    "Квін, Еллері"
+   ]
+  },
+  {
+   "id": "1989_06",
+   "year": 1989,
+   "issue": "6",
+   "cover": "1989_06.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1989_07",
+   "year": 1989,
+   "issue": "7",
+   "cover": "1989_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1989_08",
+   "year": 1989,
+   "issue": "8",
+   "cover": "1989_08.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1989_09",
+   "year": 1989,
+   "issue": "9",
+   "cover": "1989_09.webp",
+   "american_authors": [
+    "Кук, Робін"
+   ]
+  },
+  {
+   "id": "1989_10",
+   "year": 1989,
+   "issue": "10",
+   "cover": "1989_10.webp",
+   "american_authors": [
+    "Кук, Робін"
+   ]
+  },
+  {
+   "id": "1989_11",
+   "year": 1989,
+   "issue": "11",
+   "cover": "1989_11.webp",
+   "american_authors": [
+    "Азімов, Айзек",
+    "Чандлер (Чендлер), Реймонд"
+   ]
+  },
+  {
+   "id": "1989_12",
+   "year": 1989,
+   "issue": "12",
+   "cover": "1989_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1990_01",
+   "year": 1990,
+   "issue": "1",
+   "cover": "1990_01.webp",
+   "american_authors": [
+    "Плат, Сільвія"
+   ]
+  },
+  {
+   "id": "1990_02",
+   "year": 1990,
+   "issue": "2",
+   "cover": "1990_02.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1990_03",
+   "year": 1990,
+   "issue": "3",
+   "cover": "1990_03.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1990_04",
+   "year": 1990,
+   "issue": "4",
+   "cover": "1990_04.webp",
+   "american_authors": [
+    "Кепп, Ел"
+   ]
+  },
+  {
+   "id": "1990_05",
+   "year": 1990,
+   "issue": "5",
+   "cover": "1990_05.webp",
+   "american_authors": [
+    "Кепп, Ел"
+   ]
+  },
+  {
+   "id": "1990_06",
+   "year": 1990,
+   "issue": "6",
+   "cover": "1990_06.webp",
+   "american_authors": [
+    "Кепп, Ел"
+   ]
+  },
+  {
+   "id": "1990_07",
+   "year": 1990,
+   "issue": "7",
+   "cover": "1990_07.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1990_08",
+   "year": 1990,
+   "issue": "8",
+   "cover": "1990_08.webp",
+   "american_authors": [
+    "Воннегут, Курт"
+   ]
+  },
+  {
+   "id": "1990_09",
+   "year": 1990,
+   "issue": "9",
+   "cover": "1990_09.webp",
+   "american_authors": [
+    "Воннегут, Курт"
+   ]
+  },
+  {
+   "id": "1990_10",
+   "year": 1990,
+   "issue": "10",
+   "cover": "1990_10.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1990_11",
+   "year": 1990,
+   "issue": "11",
+   "cover": "1990_11.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1990_12",
+   "year": 1990,
+   "issue": "12",
+   "cover": "1990_12.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1991_01",
+   "year": 1991,
+   "issue": "1",
+   "cover": "1991_01.webp",
+   "american_authors": []
+  },
+  {
+   "id": "1991_02",
+   "year": 1991,
+   "issue": "2",
+   "cover": "1991_02.webp",
+   "american_authors": [
+    "Холдінг, Джеймс"
+   ]
+  },
+  {
+   "id": "1991_03",
+   "year": 1991,
+   "issue": "3",
+   "cover": "1991_03.webp",
+   "american_authors": [
+    "Шеклі, Роберт"
+   ]
+  },
+  {
+   "id": "1991_04",
+   "year": 1991,
+   "issue": "4",
+   "cover": "1991_04.webp",
+   "american_authors": [
+    "Стоун, Ірвінг",
+    "Фелсен, Генрі Грегор"
+   ]
+  },
+  {
+   "id": "1991_05",
+   "year": 1991,
+   "issue": "5",
+   "cover": "1991_05.webp",
+   "american_authors": [
+    "Гаррісон, Гаррі",
+    "Стоун, Ірвінг"
+   ]
+  },
+  {
+   "id": "1991_06",
+   "year": 1991,
+   "issue": "6",
+   "cover": "1991_06.webp",
+   "american_authors": [
+    "Беллоу, Сол"
+   ]
+  },
+  {
+   "id": "1991_07",
+   "year": 1991,
+   "issue": "7",
+   "cover": "1991_07.webp",
+   "american_authors": [
+    "Аллен, Вуді",
+    "Беллоу, Сол"
+   ]
+  },
+  {
+   "id": "1991_08",
+   "year": 1991,
+   "issue": "8",
+   "cover": "1991_08.webp",
+   "american_authors": [
+    "Беллоу, Сол",
+    "Каммінгс, Едвард Естлін",
+    "Ле Гуїн, Урсула"
+   ]
+  },
+  {
+   "id": "1991_09",
+   "year": 1991,
+   "issue": "9",
+   "cover": "1991_09.webp",
+   "american_authors": [
+    "Кінг, Стівен",
+    "Хеммет, Дешіл"
+   ]
+  },
+  {
+   "id": "1991_10",
+   "year": 1991,
+   "issue": "10",
+   "cover": "1991_10.webp",
+   "american_authors": [
+    "Кінг, Стівен",
+    "Хайнлайн, Роберт"
+   ]
+  },
+  {
+   "id": "1991_11",
+   "year": 1991,
+   "issue": "11",
+   "cover": "1991_11.webp",
+   "american_authors": [
+    "Кінг, Стівен",
+    "Маккаллерс, Карсон"
+   ]
+  },
+  {
+   "id": "1991_12",
+   "year": 1991,
+   "issue": "12",
+   "cover": "1991_12.webp",
+   "american_authors": [
+    "Хантер, Івен",
+    "Чандлер (Чендлер), Реймонд"
+   ]
+  }
+ ]
+}

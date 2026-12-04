@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1973-10_222_001.jpg",
+  "journal": "vsesvit",
+  "year": "1973",
+  "issue": "10",
+  "page": 222,
+  "crop_index": 1,
+  "confidence": 0.4816,
+  "bbox_norm": [
+    0.468591,
+    0.469779,
+    0.857385,
+    0.873718
+  ],
+  "bbox_px": [
+    47,
+    61,
+    1057,
+    1680
+  ],
+  "page_w": 1178,
+  "page_h": 1853,
+  "source_pdf": "vsesvit-1973-10.pdf"
+}

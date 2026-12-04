@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1979-05_109_001.jpg",
+  "journal": "vsesvit",
+  "year": "1979",
+  "issue": "05",
+  "page": 109,
+  "crop_index": 1,
+  "confidence": 0.8542,
+  "bbox_norm": [
+    0.498762,
+    0.478866,
+    0.365512,
+    0.47405
+  ],
+  "bbox_px": [
+    383,
+    452,
+    826,
+    1338
+  ],
+  "page_w": 1212,
+  "page_h": 1869,
+  "source_pdf": "vsesvit-1979-05.pdf"
+}

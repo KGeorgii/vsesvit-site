@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1977-03_220_001.jpg",
+  "journal": "vsesvit",
+  "year": "1977",
+  "issue": "03",
+  "page": 220,
+  "crop_index": 1,
+  "confidence": 0.9227,
+  "bbox_norm": [
+    0.551037,
+    0.449024,
+    0.836515,
+    0.600868
+  ],
+  "bbox_px": [
+    160,
+    274,
+    1168,
+    1382
+  ],
+  "page_w": 1205,
+  "page_h": 1844,
+  "source_pdf": "vsesvit-1977-03.pdf"
+}

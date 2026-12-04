@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1976-03_236_001.jpg",
+  "journal": "vsesvit",
+  "year": "1976",
+  "issue": "03",
+  "page": 236,
+  "crop_index": 1,
+  "confidence": 0.9291,
+  "bbox_norm": [
+    0.449341,
+    0.519741,
+    0.771829,
+    0.301748
+  ],
+  "bbox_px": [
+    77,
+    654,
+    1014,
+    1189
+  ],
+  "page_w": 1214,
+  "page_h": 1773,
+  "source_pdf": "vsesvit-1976-03.pdf"
+}

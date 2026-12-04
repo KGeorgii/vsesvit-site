@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1970-08_139_001.jpg",
+  "journal": "vsesvit",
+  "year": "1970",
+  "issue": "08",
+  "page": 139,
+  "crop_index": 1,
+  "confidence": 0.4551,
+  "bbox_norm": [
+    0.504218,
+    0.190931,
+    0.275146,
+    0.28926
+  ],
+  "bbox_px": [
+    565,
+    97,
+    989,
+    703
+  ],
+  "page_w": 1541,
+  "page_h": 2095,
+  "source_pdf": "vsesvit-1970-08.pdf"
+}

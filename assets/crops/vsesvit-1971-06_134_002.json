@@ -1,0 +1,24 @@
+{
+  "filename": "vsesvit-1971-06_134_002.jpg",
+  "journal": "vsesvit",
+  "year": "1971",
+  "issue": "06",
+  "page": 134,
+  "crop_index": 2,
+  "confidence": 0.9451,
+  "bbox_norm": [
+    0.80372,
+    0.405242,
+    0.289929,
+    0.153674
+  ],
+  "bbox_px": [
+    1027,
+    733,
+    1479,
+    1076
+  ],
+  "page_w": 1559,
+  "page_h": 2232,
+  "source_pdf": "vsesvit-1971-06.pdf"
+}
